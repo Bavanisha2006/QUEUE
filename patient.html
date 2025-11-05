@@ -1,0 +1,59 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Patient Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Q-Free Health</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="patient.html">Book Appointment</a>
+      <a href="hospital.html">Hospital</a>
+    </nav>
+  </header>
+
+  <h2>Book Your Appointment</h2>
+
+  <div class="card">
+    <label>Name</label>
+    <input id="pname" placeholder="Enter your name" required>
+
+    <label>Hospital</label>
+    <select id="hospital" required>
+      <option value="">Select Hospital</option>
+      <option>City Clinic</option>
+      <option>HealthPlus Hospital</option>
+    </select>
+
+    <label>Doctor</label>
+    <select id="doctor" required>
+      <option value="">Select Doctor</option>
+      <option>Dr. Rao</option>
+      <option>Dr. Singh</option>
+    </select>
+
+    <label>Preferred Time</label>
+    <input id="ptime" placeholder="10:00 AM" required>
+
+    <button onclick="book()">Book Appointment</button>
+    <button style="background:#e53935" onclick="cancel()">Cancel Appointment</button>
+
+    <div id="status"></div>
+  </div>
+
+  <div class="hospital-info">
+    <h3>🏥 Hospital Details</h3>
+    <p><b>City Clinic</b> — Fast and affordable care for all.</p>
+    <p>Address: 22 Health Street, Chennai</p>
+    <p>Doctors: Dr. Rao (General Physician), Dr. Singh (Cardiologist)</p>
+    <p>Timings: 8:00 AM – 6:00 PM</p>
+  </div>
+
+  <footer>© 2025 Queue-Free Healthcare App</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

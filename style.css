@@ -1,0 +1,122 @@
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: #f1cfe4;
+    margin: 0;
+    padding: 0;
+    color: #333;
+  }
+  
+  header {
+    background: #1e88e5;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  header h1 {
+    font-size: 22px;
+    margin: 0;
+  }
+  
+  header nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    font-weight: 500;
+  }
+  
+  header nav a:hover {
+    text-decoration: underline;
+  }
+  
+  h2 {
+    text-align: center;
+    color: #1e88e5;
+  }
+  
+  button {
+    background: #1e88e5;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 20px;
+    margin: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: background 0.2s;
+  }
+  
+  button:hover {
+    background: #1565c0;
+  }
+  
+  .card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 20px;
+    max-width: 450px;
+    margin: 20px auto;
+  }
+  
+  input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 14px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+  }
+  
+  #status {
+    background: #e3f2fd;
+    padding: 10px;
+    border-radius: 8px;
+    display: none;
+    text-align: center;
+  }
+  
+  footer {
+    text-align: center;
+    color: #666;
+    padding: 20px;
+    font-size: 13px;
+  }
+  
+  table {
+    border-collapse: collapse;
+    width: 90%;
+    margin: 20px auto;
+    background: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+  
+  th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+  }
+  
+  th {
+    background: #1e88e5;
+    color: white;
+  }
+  
+
+  .hospital-info {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 15px;
+    max-width: 600px;
+    margin: 20px auto;
+  }
+  
+  .hospital-info p {
+    margin: 4px 0;
+    line-height: 1.4;
+  }
+  
